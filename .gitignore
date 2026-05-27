@@ -1,0 +1,13 @@
+outputs/
+*.log
+*.pkl
+*.pt
+*.ckpt
+*.npz
+*.npy
+__pycache__/
+.pytest_cache/
+.DS_Store
+result.json
+result.zip
+.claude/
